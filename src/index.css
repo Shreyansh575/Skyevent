@@ -1,0 +1,21 @@
+@import 'tailwindcss';
+
+@font-face{
+    font-family: 'logo';
+    src: url('../public/Fonts/montserrat.semibold.ttf');
+}
+@font-face{
+    font-family: 'italic';
+    src: url('../public/Fonts/montserrat.italic.ttf');
+}
+@font-face{
+    font-family: 'Links';
+    src: url('../public/Fonts/montserrat.bold\ \(1\).ttf');
+}
+@font-face{
+    font-family: 'singin';
+    src: url('../public/Fonts/poppins.medium.ttf');
+}
+::-webkit-scrollbar {
+  display: none;
+}
